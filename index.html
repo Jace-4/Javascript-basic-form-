@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Manger</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="container">
+  <h1>Contact Manager</h1>
+
+
+  <!--form-->
+  <div class="form-card">
+    <h2 id="form-title">Add New Contact</h2>
+    <div class="field">
+      <input type="text" id="name" placeholder="Enter Name"/>
+      <div class="error-msg" id="err-name">Name is required.</div>
+    </div>
+    <div class="field">
+      <input type="email" id="email" placeholder="Enter Email"/>
+      <div class="error-msg" id="err-email">Valid email is required.</div>
+    </div>
+    <div class="field">
+      <input type="tel" id="phone" placeholder="Enter Phone Number"/>
+      <div class="error-msg" id="err-phone">Phone number is required.</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-primary" id="submit-btn" onclick="handleSubmit()">Add Contact</button>
+      <button class="btn-cancel" id="cancel-btn" style="display:none" onclick="cancelEdit()">Cancel</button>
+    </div>
+  </div>
+
+  <!--search -->
+  <div class="search-wrap">
+    <input type="search" id="search" placeholder="Search by name or email..." oninput="renderList()"/>
+  </div>
+
+
+  <!-- list--> 
+  <div class="list-header">
+    <span>Contacts</span>
+  </div>
+  <div id="contacts-list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
